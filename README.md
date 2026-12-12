@@ -12,7 +12,7 @@
 
 </div>
 
-> 안녕하세요 풀스택 개발자 사르도르벡(Edward)입니다.<br/>
+> 안녕하세요 풀스택 개발자 사르도르벡 (베키)라고 합니다.<br/>
 > 호서대학교 대학원에서 컴퓨터공학을 전공했고 Node.js · NestJS · Next.js로 기획부터 DB 설계 · API · 프론트엔드 · 배포까지 혼자 완성한 서비스를 만들어 왔습니다.<br/>
 > 한국어 TOPIK 4급이며 풀스택 / 소프트웨어 엔지니어 포지션을 찾고 있습니다.
 
@@ -20,7 +20,7 @@
 
 ## About
 
-- Full-stack developer who builds products **end to end** — planning, database design, REST APIs, frontend, tests and deployment.
+- Full-stack developer who builds products **end to end** — planning, database design, REST APIs, GraphQL APIs, frontend, tests and deployment.
 - Strongest on the **backend and database side**: MVC and modular NestJS architecture, MongoDB and PostgreSQL schema design, transactions, indexes and data integrity.
 - Every project below is a **solo build that is deployed and running**, with real-world flows such as payments (Toss Payments test mode), real-time updates (Socket.IO) and LLM API integration (Google Gemini).
 - M.S. coursework in Computer Engineering, Hoseo University (2026) · Currently taking an online Agentic Full-Stack AI Engineering course (until early 2027).
